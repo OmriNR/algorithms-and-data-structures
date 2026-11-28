@@ -1,6 +1,6 @@
-from DataSturctures.graph import Graph
-from DataSturctures.queue import Queue
-from DataSturctures.stack import Stack
+from DataStructures.graph import Graph
+from DataStructures.queue import Queue
+from DataStructures.stack import Stack
 
 WHITE, GRAY, BLACK = 0, 1, 2   # not discovered / discovered / finished
 

@@ -1,4 +1,4 @@
-from DataSturctures.heap import heapify
+from DataStructures.heap import heapify
 
 def selection_sort(arr): #O(n^2)
     n = len(arr)

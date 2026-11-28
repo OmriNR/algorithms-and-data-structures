@@ -1,5 +1,5 @@
-from DataSturctures.graph import Graph
-from DataSturctures.heap import MinHeap
+from DataStructures.graph import Graph
+from DataStructures.heap import MinHeap
 from Algorithems.SortingAlgorithms.non_compersion_sorts import lsd_radix_sort
 
 def prim(graph: Graph, s: int = 0): #O(|E| * log(|V|) )
