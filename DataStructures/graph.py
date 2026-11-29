@@ -297,7 +297,10 @@ class HashTableGraph:
         return v in self._adj(u)
 
     def are_neighbors(self, u: int, v: int) -> bool:  # O(1)
-        return self.has_edge(u, v) or self.has_edge(v, u)
+        if self.directed:
+            return self.has_edge(u, v)
+        else:
+            return self.has_edge(u, v) or self.has_edge(v, u)
 
     def add_edge(self, u: int, v: int, weight=1) -> None:  # O(1) new edge, O(m) weight update
         self._check_vertex(u)
