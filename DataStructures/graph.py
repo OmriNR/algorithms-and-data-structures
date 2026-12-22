@@ -327,6 +327,15 @@ class HashTableGraph:
             raise ValueError(f"edge ({u}, {v}) is not in the graph")
         return self._adj(u).get(v)
 
+    def set_weight(self, u : int, v: int, weight):
+        if not self.has_edge(u,v):
+            raise ValueError(f"edge ({u}, {v}) is not in the graph")
+
+        self._record_edge(u, v, weight, existed=v in self._adj(u))
+        self._adj(u).insert(v, weight)
+        if not self.directed:
+            self._adj(v).insert(u, weight)
+
     def out_degree(self, v: int) -> int:  # O(1) - the size of v's table
         self._check_vertex(v)
         return len(self._adj(v))
